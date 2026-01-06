@@ -1,3 +1,10 @@
+**Conteúdo:**
+- 40 funcionários reais (nomes brasileiros)
+- 8 colunas: ID, Nome, Posição, Gênero, Anos de Experiência, Educação, Departamento, Salário
+- Período: 2024
+- Múltiplos departamentos (Engineering, Analytics, Product, HR, Finance, etc)
+
+
 ID,Nome,Posição,Gênero,Anos_Experiência,Educação,Departamento,Salário_R$
 1,João Silva,Junior Developer,M,2,Graduação,Engineering,6000
 2,Maria Santos,Junior Developer,F,2,Graduação,Engineering,5500
